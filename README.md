@@ -6,11 +6,13 @@
 
 ## About me
 
-I am a Ph.D.-trained Economist and Senior Data Scientist with over a decade of experience in economic research and analytics across government, industry, international development, and academia.
+I am a Ph.D.-trained Economist, Senior Data Scientist, and University Instructor with over a decade of professional experience across government, industry, international development, and academia.
 
-My expertise spans applied economics, econometrics, quantitative research, statistical modeling, machine learning, economic forecasting, and generative AI. I work at the intersection of economics and data science, combining rigorous empirical methods with advanced computational techniques to address complex economic, policy, and business challenges.
+My expertise spans applied economics, econometrics, quantitative research, data science, statistical modeling, machine learning, predictive analytics, economic forecasting, and generative AI. I combine rigorous economic reasoning and empirical research with advanced computational methods to address complex economic, policy, and business challenges.
 
-I focus on reproducible research, reliable model evaluation, and the development of analytical systems that translate complex data into actionable insights.
+Alongside my professional and research experience, I teach university-level courses in Data Science, Machine Learning, Artificial Intelligence, Statistics, and Big Data Analytics. I am passionate about bridging the gap between theoretical concepts and real-world applications, helping students develop practical analytical and problem-solving skills.
+
+My work focuses on reproducible research, robust statistical and machine learning models, evidence-based decision-making, and the development of reliable AI-powered analytical systems that transform complex data into actionable insights.
 
 ## Core expertise
 
