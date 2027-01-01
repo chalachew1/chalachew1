@@ -1,24 +1,28 @@
 # Dr. Chalachew Temesgen Jemberie
 
-**Economist | Econometrician | Senior Data Scientist | Applied AI Researcher**
+**Economist | Senior Data Scientist | Econometrician | Applied AI Researcher**
 
-I am a Ph.D.-trained economist and senior data scientist working at the intersection of rigorous empirical research, machine learning, forecasting, and generative AI. My experience spans government, industry, international development, and university teaching. I focus on building reproducible analytical systems that translate complex data into reliable, actionable insights.
+[LinkedIn](https://www.linkedin.com/in/chalachew-temesgen-jemberie-phd-74941428/) · [Google Scholar](https://scholar.google.com/citations?user=VwGkN-sAAAAJ) · [GitHub](https://github.com/chalachew1)
 
-## Research interests
+## About me
 
-- Applied econometrics and economic analysis
-- Labor-market intelligence and workforce forecasting
-- Land economics, agricultural land markets, and hedonic pricing
-- Machine learning, model validation, and explainable AI
-- LLMs, retrieval-augmented generation (RAG), natural-language-to-SQL, and AI evaluation
-- Economic value of data and AI's impact on work
+I am a Ph.D.-trained Economist and Senior Data Scientist with over a decade of experience in economic research and analytics across government, industry, international development, and academia.
 
-## Technical toolkit
+My expertise spans applied economics, econometrics, quantitative research, statistical modeling, machine learning, economic forecasting, and generative AI. I work at the intersection of economics and data science, combining rigorous empirical methods with advanced computational techniques to address complex economic, policy, and business challenges.
 
-**Languages:** Python · R · SQL · PySpark  
-**Modeling:** Regression · Time-series forecasting · Tree-based ML · Classification · Clustering · Statistical inference  
-**AI and engineering:** LLM applications · RAG · NL-to-SQL · FastAPI · Streamlit · Git · Docker  
-**Platforms:** Azure ML · Databricks · AWS SageMaker · Power BI · Tableau
+I focus on reproducible research, reliable model evaluation, and the development of analytical systems that translate complex data into actionable insights.
+
+## Core expertise
+
+| Economics & Econometrics | Data Science & AI |
+| --- | --- |
+| Applied economic research and quantitative analysis | Statistical learning and machine learning |
+| Econometric modeling and statistical inference | Predictive modeling and exploratory data analysis |
+| Labor-market economics and workforce analytics | Classification, regression, and clustering |
+| Land economics, agricultural markets, and hedonic pricing | Time-series modeling and forecasting |
+| Economic forecasting and policy analysis | Model validation and explainable AI |
+| Microeconomic and macroeconomic analysis | Generative AI, LLMs, and RAG |
+| Empirical research design and causal inference interests | Natural-language-to-SQL and AI evaluation |
 
 ## Academic and professional experience
 
@@ -27,21 +31,54 @@ I am a Ph.D.-trained economist and senior data scientist working at the intersec
 - **University instructor** — Teaching data science, machine learning, and related subjects at UMGC and Trine University.
 - Previously worked on data science and economic research across financial regulation, energy, private industry, and international development.
 
-## Selected research
+## Research and project portfolio
+
+### Economic research
+
+My research interests include applied microeconomics, land and property economics, labor-market dynamics, economic policy, and the economic value of data.
+
+#### Selected research and publications
 
 - **Letort, É., & Temesgen, C. (2014).** [*Influence of environmental policies on farmland prices in the Bretagne region of France*](https://ideas.repec.org/a/rae/jourae/v95y2014i1p77-109.html). *Review of Agricultural and Environmental Studies*, 95(1), 77–109.
 - **Dupraz, P., & Temesgen Jemberie, C. (2012).** [*Farmland rental rate and marginal return to land: A French FADN perspective*](https://ideas.repec.org/p/hal/journl/hal-01208927.html). Research paper.
 
 [View my Google Scholar profile](https://scholar.google.com/citations?user=VwGkN-sAAAAJ) for additional research.
 
-## Selected GitHub projects
+### Econometrics and economic forecasting
 
-- [AI-Oracle-POC](https://github.com/chalachew1/AI-Oracle-POC) — exploratory AI and Oracle integration code.
+- Economic and workforce forecasting using time-series and quantitative modeling techniques.
+- Empirical analysis of economic indicators, labor markets, and transaction-level data.
+- Research interests in causal inference, robust empirical designs, and out-of-sample forecast evaluation.
+
+### Data science and machine learning
+
 - [Analysis-of-Customer-Churn-](https://github.com/chalachew1/Analysis-of-Customer-Churn-) — customer churn analysis.
 - [streamlit-breast-cancer](https://github.com/chalachew1/streamlit-breast-cancer) — Streamlit predictive-analytics project.
 - [mlops](https://github.com/chalachew1/mlops) — MLOps experiments.
 
+### Generative AI and applied AI
+
+- [AI-Oracle-POC](https://github.com/chalachew1/AI-Oracle-POC) — exploratory AI and Oracle integration code.
+- Research and development interests: reliable LLM assistants, retrieval-augmented generation (RAG), natural-language-to-SQL, and AI evaluation.
+
 *Public repositories show selected projects, not confidential client or government work.*
+
+## Technical toolkit
+
+| Area | Tools and methods |
+| --- | --- |
+| Languages | Python, R, SQL, PySpark |
+| Economics and statistics | Econometrics, regression, statistical inference, time-series forecasting |
+| Machine learning | Tree-based ML, classification, clustering, model evaluation |
+| AI and engineering | LLM applications, RAG, NL-to-SQL, FastAPI, Streamlit, Git, Docker |
+| Platforms and visualization | Azure ML, Databricks, AWS SageMaker, Power BI, Tableau |
+
+## Current research interests
+
+- Economic forecasting and labor-market intelligence
+- Applied econometrics, causal inference, and reproducible empirical research
+- Economic value of data and AI's impact on work
+- Trustworthy machine learning and reliable AI-assisted analysis
 
 ## Connect
 
