@@ -1,37 +1,58 @@
 # Dr. Chalachew Temesgen Jemberie
 
-**Economist | Senior Data Scientist | Econometrician | Applied AI Researcher**
+**Economist | Senior Data Scientist | Econometrician | University Instructor**
 
 [LinkedIn](https://www.linkedin.com/in/chalachew-temesgen-jemberie-phd-74941428/) · [Google Scholar](https://scholar.google.com/citations?user=VwGkN-sAAAAJ) · [GitHub](https://github.com/chalachew1)
 
 ## About me
 
-I am a Ph.D.-trained Economist, Senior Data Scientist, and University Instructor with over a decade of professional experience across government, industry, international development, and academia.
+I am a Ph.D.-trained Economist, Senior Data Scientist, and University Instructor with over a decade of experience across government, industry, international development, and academia.
 
-My expertise spans applied economics, econometrics, quantitative research, data science, statistical modeling, machine learning, predictive analytics, economic forecasting, and generative AI. I combine rigorous economic reasoning and empirical research with advanced computational methods to address complex economic, policy, and business challenges.
+As an economist, my work spans applied econometrics, labor-market and macroeconomic analysis, land and property economics, financial risk, pricing, economic forecasting, and policy evaluation. As a data scientist, I develop statistical and machine learning models, predictive analytics, and generative AI solutions using Python, R, SQL, and modern cloud platforms.
 
-Alongside my professional and research experience, I teach university-level courses in Data Science, Machine Learning, Artificial Intelligence, Statistics, and Big Data Analytics. I am passionate about bridging the gap between theoretical concepts and real-world applications, helping students develop practical analytical and problem-solving skills.
+I teach university-level courses in Data Science, Machine Learning, Artificial Intelligence, Statistics, and Big Data Analytics. I mentor students in empirical research, model development, evaluation, explainability, and responsible AI, connecting theoretical concepts with practical applications.
 
-My work focuses on reproducible research, robust statistical and machine learning models, evidence-based decision-making, and the development of reliable AI-powered analytical systems that transform complex data into actionable insights.
+My focus is on reproducible research, reliable model validation, and evidence-based decision-making at the intersection of economics, data science, and artificial intelligence.
 
 ## Core expertise
 
 | Economics & Econometrics | Data Science & AI |
 | --- | --- |
-| Applied economic research and quantitative analysis | Statistical learning and machine learning |
-| Econometric modeling and statistical inference | Predictive modeling and exploratory data analysis |
-| Labor-market economics and workforce analytics | Classification, regression, and clustering |
-| Land economics, agricultural markets, and hedonic pricing | Time-series modeling and forecasting |
-| Economic forecasting and policy analysis | Model validation and explainable AI |
-| Microeconomic and macroeconomic analysis | Generative AI, LLMs, and RAG |
-| Empirical research design and causal inference interests | Natural-language-to-SQL and AI evaluation |
+| Applied microeconomics, macroeconomics, and policy analysis | Statistical learning and predictive modeling |
+| Labor economics, workforce intelligence, and employment forecasting | Machine learning, deep learning, and NLP |
+| Financial econometrics, market risk, and volatility modeling | Classification, regression, clustering, and feature engineering |
+| Land economics, hedonic pricing, and spatial econometrics | Time-series forecasting and out-of-sample evaluation |
+| Demand estimation, price elasticity, and discrete-choice models | Generative AI, LLMs, RAG, and natural-language-to-SQL |
+| Panel-data models, statistical inference, and causal inference | Model explainability, responsible AI, and model validation |
+| Commodity markets, economic development, and optimization | Scalable analytics, cloud ML, MLOps, and data visualization |
 
-## Academic and professional experience
+## Professional experience
 
-- **Ph.D. in Economics (Econometrics / Statistics)** — Agrocampus Ouest, Rennes, France. Doctoral research analyzed farmland price formation in Brittany using transaction-level data.
-- **Senior Data Scientist / Economist** — District of Columbia Department of Employment Services; work includes labor-market analysis, forecasting, and applied data science.
-- **University instructor** — Teaching data science, machine learning, and related subjects at UMGC and Trine University.
-- Previously worked on data science and economic research across financial regulation, energy, private industry, and international development.
+| Organization | Role and focus |
+| --- | --- |
+| District of Columbia Department of Employment Services (2024–present) | Senior Data Scientist / Economist — labor-market research, workforce analytics, economic forecasting, and policy analysis |
+| Enterprise AI consulting (2026, project-based) | AI Scientist — applied generative AI, natural-language interfaces to structured data, and AI evaluation |
+| NextEra Energy (2023–2024) | Staff Data Scientist — energy-market analytics, demand forecasting, pricing, and predictive modeling |
+| PepsiCo / Insight Global (2022–2023) | Senior Data Scientist / Econometrician — pricing, revenue management, demand estimation, and price elasticity |
+| U.S. Office of Personnel Management (2022) | Senior Data Scientist — workforce analytics, skills analysis, predictive modeling, and cloud ML |
+| U.S. Securities and Exchange Commission (2018–2021) | Senior Statistical Programmer / Data Scientist — econometrics, financial-market risk, fund performance, and quantitative research |
+| World Bank (2015–2018) | Research Econometrics Analyst (Consultant) — development economics, commodity and land markets, quantitative research, and policy analysis |
+
+## Academic teaching and mentoring
+
+Adjunct faculty experience at **University of Maryland Global Campus (UMGC)**, **University of Maryland Baltimore County (UMBC)**, and **Trine University**.
+
+- Data Science, Big Data Analytics, and applied statistics
+- Machine Learning, predictive modeling, and model evaluation
+- Artificial Intelligence, deep learning, NLP, generative AI, and AI ethics
+- Applied analytical projects, reproducible research, and practical skills development
+
+## Education and professional certifications
+
+- **Ph.D., Economics / Econometrics (Honors)** — Agrocampus Ouest / European University of Brittany, Rennes, France (2015). Doctoral research on farmland price formation, hedonic valuation, and spatial econometrics.
+- **M.Sc., Statistics / Economics (Great Distinction)** — Addis Ababa University, Ethiopia (2007).
+- Microsoft Certified: Azure Data Scientist Associate; Azure Data Fundamentals.
+- Certified ScrumMaster (CSM).
 
 ## Research and project portfolio
 
@@ -43,6 +64,10 @@ My research interests include applied microeconomics, land and property economic
 
 - **Letort, É., & Temesgen, C. (2014).** [*Influence of environmental policies on farmland prices in the Bretagne region of France*](https://ideas.repec.org/a/rae/jourae/v95y2014i1p77-109.html). *Review of Agricultural and Environmental Studies*, 95(1), 77–109.
 - **Dupraz, P., & Temesgen Jemberie, C. (2012).** [*Farmland rental rate and marginal return to land: A French FADN perspective*](https://ideas.repec.org/p/hal/journl/hal-01208927.html). Research paper.
+
+- **Temesgen, C., & Dupraz, P. (2014).** Hedonic pricing and the role of farmers’ competition in land price formation in Bretagne, France. Agricultural and Applied Economics Association (AAEA) Conference.
+- **Temesgen, C., & Yesuf, M. (2009).** Farmer demand analysis for maintaining sorghum genetic diversity in Ethiopia. Research presentation.
+- **Temesgen, C. (2005).** Time-series analysis of money demand in the Ethiopian economy. Addis Ababa University.
 
 [View my Google Scholar profile](https://scholar.google.com/citations?user=VwGkN-sAAAAJ) for additional research.
 
@@ -69,10 +94,10 @@ My research interests include applied microeconomics, land and property economic
 
 | Area | Tools and methods |
 | --- | --- |
-| Languages | Python, R, SQL, PySpark |
-| Economics and statistics | Econometrics, regression, statistical inference, time-series forecasting |
-| Machine learning | Tree-based ML, classification, clustering, model evaluation |
-| AI and engineering | LLM applications, RAG, NL-to-SQL, FastAPI, Streamlit, Git, Docker |
+| Languages | Python, R, SQL, SAS, Stata, PySpark |
+| Economics and statistics | Panel data, spatial econometrics, GLM/GAM, ARIMA/ETS, Monte Carlo simulation, statistical inference |
+| Machine learning | scikit-learn, XGBoost, random forests, neural networks, NLP (BERT, spaCy), model evaluation |
+| AI and engineering | LLM applications, RAG, LangChain, NL-to-SQL, FastAPI, Streamlit, Git, Docker |
 | Platforms and visualization | Azure ML, Databricks, AWS SageMaker, Power BI, Tableau |
 
 ## Current research interests
